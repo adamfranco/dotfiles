@@ -3,7 +3,6 @@
 # User specific aliases and functions
 alias cvs="cvs -q"
 #alias rmds="~/bin/rmds.sh"
-alias ssh="ssh -X"
 alias gcp="git cherry-pick"
 
 
