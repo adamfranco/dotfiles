@@ -47,9 +47,11 @@ fi
 # Set VIM as the default EDITOR (override in .bashrc.local)
 export EDITOR=vim
 # Fix VIM backspace problem
-#if tty --quiet ; then
+# Only when stdin is a terminal; non-interactive shells would print
+# "stty: stdin isn't a terminal".
+if [ -t 0 ]; then
         stty erase '^?'
-#fi
+fi
 
 PATH=$PATH:/usr/sbin
 PATH=$HOME/bin:$PATH
